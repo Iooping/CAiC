@@ -1,89 +1,119 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CAiC - Cordova AI Creatives</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAiC — Cordova AI Creatives</title>
+<meta name="description" content="Cordova AI Creatives: AI-powered branding, web design, and automation for Filipino brands and student groups. Where Filipino ingenuity meets artificial intelligence.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="nav">
+  <a class="logo" href="#top">CA<span>i</span>C</a>
+  <nav>
+    <a href="#services">Services</a><a href="#about">About</a><a href="#values">Values</a><a href="#work">Work</a>
+    <a class="btn btn-small" href="#contact">Get Started</a>
+  </nav>
+  <button id="menuBtn" aria-label="Menu">☰</button>
+</header>
 
-    <canvas id="fireflies-canvas"></canvas>
-
-    <header class="hero-section">
-        <div class="glassmorphic-card">
-            <h1 class="hero-title">Empowering Filipino Brands with AI-Powered Creativity 🚀</h1>
-            <p class="hero-subtitle">We blend cutting-edge AI with strategic design to transform your vision into reality.</p>
-            <div class="cta-container">
-                <button id="get-started-btn" class="cta-button primary-cta">Get Started</button>
-                <button id="learn-more-btn" class="cta-button secondary-cta">Learn More</button>
-            </div>
-        </div>
-    </header>
-
-    <section class="chat-section">
-        <div class="glassmorphic-card chat-card">
-            <div id="ai-chat-box" class="ai-chat-box">
-                <div class="chat-header">
-                    <span class="chat-persona-name">CAiC AI Assistant</span>
-                    <button id="persona-toggle-btn" class="persona-toggle-btn">Switch Persona</button>
-                </div>
-                <div id="chat-messages" class="chat-messages">
-                    <div class="message system-message">
-                        Hello! I'm your CAiC AI Assistant. How can I help you today?
-                    </div>
-                </div>
-                <div class="chat-input-container">
-                    <input type="text" id="chat-input" placeholder="Type your message here..." class="chat-input">
-                    <button id="send-chat-btn" class="send-chat-btn">Send</button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <script src="js/main.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-</body>
-    <section class="portfolio-section">
-    <div class="glassmorphic-card portfolio-intro">
-        <h2 class="portfolio-title">Our Creative Showcase</h2>
-        <p class="portfolio-subtitle">A glimpse into our past projects and the fusion of art and AI.</p>
-    </div>
-
-    <div class="portfolio-grid">
-        <div class="portfolio-item glassmorphic-card">
-            <div class="project-media">
-                <img src="path/to/project1-thumbnail.jpg" alt="Project 1 Thumbnail" class="project-thumbnail">
-                <div class="project-overlay">
-                    <h3 class="project-name">Project Alpha</h3>
-                    <p class="project-description">An AI-generated brand identity for a local startup.</p>
-                    <a href="#project-alpha-modal" class="project-link">View Project</a>
-                </div>
-            </div>
-            <svg class="transition-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
-                <path d="M0,0 L100,0 L100,100 L0,100 Z" fill="transparent"></path>
-            </svg>
-        </div>
-
-        <div class="portfolio-item glassmorphic-card">
-            <div class="project-media">
-                <video src="path/to/project2-video.mp4" muted loop class="project-video" onmouseover="this.play()" onmouseout="this.pause()"></video>
-                <div class="project-overlay">
-                    <h3 class="project-name">Automated Social Media Campaign</h3>
-                    <p class="project-description">An AI agent that creates and schedules social content.</p>
-                    <a href="#project-beta-modal" class="project-link">View Demo</a>
-                </div>
-            </div>
-            <svg class="transition-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
-                <path d="M0,0 L100,0 L100,100 L0,100 Z" fill="transparent"></path>
-            </svg>
-        </div>
-
-        </div>
+<section class="hero" id="top">
+  <p class="eyebrow">Cordova AI Creatives · Relaunched 2026</p>
+  <h1>Where Filipino ingenuity meets <span class="grad">artificial intelligence.</span></h1>
+  <p class="sub">We empower Filipino brands and student groups with AI-powered design, storytelling, and automation — culturally relevant, strategically sound, and built to evolve.</p>
+  <div class="cta"><a class="btn" href="#contact">Start a project</a><a class="btn btn-ghost" href="#services">Explore services</a></div>
+  <div class="stats">
+    <div><strong>5</strong><span>service lines</span></div>
+    <div><strong>AI + Human</strong><span>design workflow</span></div>
+    <div><strong>PH → TW</strong><span>Bacolod roots, Kaohsiung based</span></div>
+  </div>
 </section>
-</html>
 
+<section id="services" class="section">
+  <h2>Our Services</h2>
+  <p class="lead">A modular service suite — pick one, or combine them into a full brand system.</p>
+  <div class="grid">
+    <article class="card"><div class="icon">🎨</div><h3>AI-Powered Branding &amp; Content Packs</h3><ul><li>Logos, palettes, font pairings, Canva templates</li><li>Generative AI prompts tailored to brand identity</li><li>Social media content packs: captions, hashtags, post designs</li></ul></article>
+    <article class="card"><div class="icon">🌐</div><h3>Web Design &amp; Optimization</h3><ul><li>Responsive websites with AI-driven UX/UI</li><li>Structured sections: About, Services, Portfolio, Contact</li><li>CTA buttons, feedback forms, UX enhancements</li></ul></article>
+    <article class="card"><div class="icon">🤖</div><h3>AI Agent Setup &amp; Automation</h3><ul><li>Custom chatbots and virtual assistants</li><li>Social media automation: auto-replies, lead capture</li><li>Backend troubleshooting and API linking</li></ul></article>
+    <article class="card"><div class="icon">🎓</div><h3>Academic &amp; Organizational Support</h3><ul><li>Persuasive letters, endorsements, formal requests</li><li>Document clarity and formatting</li><li>Advocacy support for academic initiatives</li></ul></article>
+    <article class="card"><div class="icon">🧪</div><h3>Creative Consulting &amp; Iteration</h3><ul><li>Feedback-driven design refinement</li><li>Cultural storytelling and font experimentation</li><li>Strategic branding and copywriting advice</li></ul></article>
+    <article class="card card-cta"><h3>Not sure where to start?</h3><p>Tell us your goal and budget — we'll recommend the smallest package that gets you moving.</p><a class="btn btn-small" href="#contact">Ask CAiC</a></article>
+  </div>
+</section>
+
+<section id="about" class="section alt">
+  <h2>About CAiC</h2>
+  <div class="two">
+    <div>
+      <h3>Vision &amp; Mission</h3>
+      <p>To empower Filipino brands and student groups by delivering culturally relevant, AI-powered design and storytelling. We envision a future where local creativity thrives on a global stage, propelled by brilliant technology.</p>
+      <p>Founded by <strong>Joshua Cordova</strong> — computer engineer, now studying semiconductor equipment engineering in Taiwan — CAiC blends engineering rigor with creative flair.</p>
+      <p><a href="https://cordova-portfolio.vercel.app" target="_blank" rel="noopener">See Joshua's portfolio →</a></p>
+    </div>
+    <div>
+      <h3>What makes us different</h3>
+      <ul class="check">
+        <li><strong>AI-powered branding</strong> — market and audience analysis so identity is beautiful <em>and</em> strategic.</li>
+        <li><strong>Modular content packs</strong> — flexible asset libraries that adapt to any platform.</li>
+        <li><strong>Cultural relevance</strong> — Filipino art, symbols, and design principles at the core.</li>
+      </ul>
+      <h3>Credentials</h3>
+      <ul class="check"><li>Google BI &amp; Cybersecurity certifications</li><li>Google DevFest Bacolod attendee</li><li>GDG Bacolod workshop participant</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="values" class="section">
+  <h2>Our Values</h2>
+  <div class="grid grid-4">
+    <article class="card"><h3>Clarity</h3><p>Clear communication and transparent processes build trust.</p></article>
+    <article class="card"><h3>Collaboration</h3><p>We work with you, not just for you. Your vision is our blueprint.</p></article>
+    <article class="card"><h3>Modularity</h3><p>Flexible, scalable solutions designed for future growth.</p></article>
+    <article class="card"><h3>Empathy</h3><p>We design with the end-user in mind, creating experiences that resonate.</p></article>
+  </div>
+</section>
+
+<section id="work" class="section alt">
+  <h2>Creative Showcase</h2>
+  <p class="lead">A glimpse into the fusion of art and AI.</p>
+  <div class="grid">
+    <article class="card"><div class="icon">🚀</div><h3>Project Alpha</h3><p>An AI-generated brand identity for a local startup — logo system, palette, and social templates.</p></article>
+    <article class="card"><div class="icon">📣</div><h3>Automated Social Campaign</h3><p>An AI agent that creates and schedules social content, keeping a brand active without daily manual work.</p></article>
+    <article class="card"><div class="icon">💬</div><h3>CAiC AI Assistant</h3><p>Our own FAQ assistant — try it in the corner of this page. The same setup we build for clients.</p></article>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Let's build something brilliant together</h2>
+  <p class="lead">Whether you're ready to launch or just exploring ideas, we'd love to hear from you.</p>
+  <form id="contactForm" class="form">
+    <label>First name<input required name="first" autocomplete="given-name"></label>
+    <label>Last name<input required name="last" autocomplete="family-name"></label>
+    <label>Email<input required type="email" name="email" autocomplete="email"></label>
+    <label>Business / organization<input name="business"></label>
+    <label>Service interest<select name="service"><option>AI-Powered Branding</option><option>Web Design</option><option>AI Agent &amp; Automation</option><option>Academic Support</option><option>Creative Consulting</option></select></label>
+    <label>Budget range<select name="budget"><option>₱500–₱1k</option><option>₱2k–₱5k</option><option>₱6k–₱10k</option><option>₱15k+</option></select></label>
+    <label class="full">Message<textarea required name="message" rows="4"></textarea></label>
+    <button class="btn full" type="submit">Send message</button>
+    <p class="note full">Opens your email app addressed to CAiC — no data is stored on this site.</p>
+  </form>
+</section>
+
+<footer>
+  <p><strong>CAiC</strong> — Cordova AI Creatives · Bacolod roots, Kaohsiung based</p>
+  <p><a href="https://cordova-portfolio.vercel.app">Portfolio</a> · <a href="https://github.com/Iooping/CAiC">GitHub</a> · <a href="https://www.linkedin.com/in/joshua-cordova-445442247/">LinkedIn</a></p>
+  <p class="muted">© 2025–2026 CAiC. Relaunched December 2026.</p>
+</footer>
+
+<button id="chatFab" aria-label="Chat with CAiC assistant">💬</button>
+<div id="chatBox" hidden>
+  <div class="chat-head">CAiC AI Assistant <button id="chatClose" aria-label="Close chat">✕</button></div>
+  <div id="chatLog"><p class="bot">Hello! I'm your CAiC AI Assistant. Ask me about services, pricing, or how to start.</p></div>
+  <form id="chatForm"><input id="chatInput" placeholder="Type a question…" autocomplete="off"><button>Send</button></form>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
