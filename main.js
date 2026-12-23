@@ -8,8 +8,8 @@ const fab=document.getElementById('chatFab'),box=document.getElementById('chatBo
 fab.onclick=()=>{box.hidden=!box.hidden;};
 document.getElementById('chatClose').onclick=()=>box.hidden=true;
 const rules=[
- [/price|cost|budget|how much|₱|peso/i,"Packages start at ₱500–₱1k for small content packs; branding and web projects typically run ₱2k–₱15k+ depending on scope. Share your budget in the contact form and we'll match a package."],
- [/service|offer|do you do/i,"We offer AI-powered branding & content packs, web design, AI agent setup & automation, academic/organizational support, and creative consulting. See the Services section for details."],
+ [/price|cost|budget|how much|₱|peso/i,"Our Lead-to-Booking System is US$497–750 / ₱25,000 for founding clients (standard US$997–1,497 after). Branding and web projects are scoped per project. Tell us your goal in the contact form and we will reply with a fixed quote."],
+ [/service|offer|do you do/i,"Our main offer is the Lead-to-Booking System: funnel + booking form + CRM pipeline + automatic follow-up, built async in 10–14 days. We also do AI-powered branding, web design, AI agent setup, and creative consulting."],
  [/chatbot|agent|automat/i,"Yes — we set up custom chatbots and social-media automation (auto-replies, lead capture). This very assistant is a demo of the FAQ style we build."],
  [/start|begin|hire|order|project/i,"Easy: fill in the contact form below with your goal and budget, and Joshua will reply by email. Or ask me anything first."],
  [/who|joshua|founder|about/i,"CAiC (Cordova AI Creatives) was founded by Joshua Cordova, a computer engineer from Bacolod now studying semiconductor equipment engineering in Taiwan."],
