@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAiC Demo — Lead-to-Booking System (Sample)</title>
+<style>
+  :root{--cream:#fff8ec;--ink:#17233b;--blue:#2563eb;--deep:#122a5e;--gold:#f2b33d;--card:#ffffff;--muted:#5b6b84;--line:#eadfc8;--green:#12805c}
+  *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 85% -10%,#ffe3a3 0,transparent 55%),radial-gradient(800px 500px at -10% 20%,#dbeafe 0,transparent 55%),var(--cream);color:var(--ink)}
+  .wrap{max-width:1120px;margin:0 auto;padding:28px 20px 64px}
+  .badge{display:inline-flex;gap:8px;align-items:center;background:#17233b;color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.02em}
+  .badge span{color:var(--gold)}
+  header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:34px}
+  .brand{font-weight:900;font-size:22px}.brand em{color:var(--blue);font-style:normal}
+  .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch}
+  @media(max-width:860px){.hero{grid-template-columns:1fr}}
+  h1{font-size:clamp(38px,6vw,64px);line-height:.98;margin:14px 0 16px;letter-spacing:-.03em}
+  h1 .hl{color:var(--blue)} h1 .gold{color:#d98a00}
+  .sub{font-size:19px;line-height:1.55;color:var(--muted);max-width:620px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-weight:700;font-size:14px;box-shadow:0 6px 18px rgba(23,35,59,.06)}
+  .cta{display:inline-block;background:var(--blue);color:#fff;text-decoration:none;font-weight:900;padding:16px 24px;border-radius:16px;box-shadow:0 14px 30px rgba(37,99,235,.28)}
+  .cta.secondary{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none;margin-left:10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:26px;box-shadow:0 20px 50px rgba(23,35,59,.10)}
+  .card h2,.card h3{margin-top:0}
+  label{display:block;font-weight:800;font-size:14px;margin:16px 0 7px}
+  input,select,textarea{width:100%;padding:14px 15px;border:1.5px solid #dbe3ef;border-radius:14px;font:inherit;background:#fbfdff}
+  button{width:100%;margin-top:20px;background:var(--gold);border:0;padding:16px;border-radius:16px;font:inherit;font-weight:900;cursor:pointer}
+  .small{font-size:13px;color:var(--muted);line-height:1.5}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+  @media(max-width:860px){.grid{grid-template-columns:1fr}}
+  .num{width:42px;height:42px;border-radius:14px;background:#e8efff;color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:20px;margin-bottom:14px}
+  .pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+  @media(max-width:860px){.pipeline{grid-template-columns:1fr 1fr}}
+  .stage{background:#f7f9ff;border:1.5px dashed #c7d6f5;border-radius:18px;padding:16px;min-height:118px}
+  .stage.active{border-style:solid;border-color:var(--green);background:#ecfdf5}
+  .stage b{display:block;margin-bottom:8px}.lead{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:14px;font-weight:700}
+  .timeline{margin:0;padding:0;list-style:none}
+  .timeline li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .timeline li:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:900}
+  .success{display:none;margin-top:16px;background:#ecfdf5;border:1px solid #a7e8c9;color:#065f46;padding:14px;border-radius:14px;font-weight:800}
+  footer{margin-top:34px;text-align:center;color:var(--muted);font-size:14px;line-height:1.6}
+  a{color:var(--blue);font-weight:800}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">CAiC <em>Cordova AI Creatives</em></div>
+    <div class="badge">SAMPLE DEMO <span>•</span> fictional coach, no real client data</div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="badge">Lead-to-Booking System</div>
+      <h1>Turn inquiries into <span class="hl">booked calls</span> — without losing leads in <span class="gold">DMs.</span></h1>
+      <p class="sub">A sample funnel for “Maya Santos, Business Clarity Coach.” One page captures the lead, one form qualifies them, and automatic follow-up keeps the conversation moving until they book.</p>
+      <div class="chips">
+        <span class="chip">✓ Landing page</span><span class="chip">✓ Booking form</span><span class="chip">✓ CRM pipeline</span><span class="chip">✓ Auto follow-up</span>
+      </div>
+      <a class="cta" href="#book">Try the sample booking form ↓</a>
+      <a class="cta secondary" href="caic-offer-sheet.html">See the CAiC offer</a>
+      <p class="small" style="margin-top:18px">Built as a demo of the system CAiC installs for coaches, consultants, and course creators in GoHighLevel / Kajabi. Try submitting the form — watch the pipeline update below.</p>
+    </div>
+
+    <div class="card" id="book">
+      <h2>Book a free clarity call</h2>
+      <p class="small">Sample form only — nothing is sent or stored.</p>
+      <form id="demoForm">
+        <label for="name">Your name</label>
+        <input id="name" required placeholder="e.g. Alex Reyes">
+        <label for="email">Email</label>
+        <input id="email" type="email" required placeholder="alex@example.com">
+        <label for="goal">What do you want help with?</label>
+        <select id="goal">
+          <option>Getting consistent clients</option>
+          <option>Launching my first offer</option>
+          <option>Fixing my funnel / follow-up</option>
+          <option>Something else</option>
+        </select>
+        <label for="time">Preferred time</label>
+        <select id="time">
+          <option>Weekday morning</option><option>Weekday afternoon</option><option>Weekend</option>
+        </select>
+        <button type="submit">Request my call →</button>
+        <div class="success" id="success">✅ Sample lead captured. In a real build, the confirmation + reminders would now send automatically.</div>
+      </form>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card"><div class="num">1</div><h3>Capture</h3><p class="small">A focused page and short application form replace “DM me for details.” Every inquiry lands in one place.</p></div>
+    <div class="card"><div class="num">2</div><h3>Follow up automatically</h3><p class="small">Instant confirmation, a reminder before the call, and a polite nudge if they don’t book — no manual chasing.</p></div>
+    <div class="card"><div class="num">3</div><h3>See every lead</h3><p class="small">A simple pipeline shows who inquired, who booked, who showed up, and who needs a follow-up today.</p></div>
+  </section>
+
+  <section class="card" style="margin-top:28px">
+    <h2>Your pipeline, at a glance</h2>
+    <p class="small">Submit the sample form above and your lead appears in “New inquiry.” In the real system it moves automatically as they book and attend.</p>
+    <div class="pipeline">
+      <div class="stage" id="stage-new"><b>🆕 New inquiry</b><div id="leadSlot"><span class="small">Waiting for a sample lead…</span></div></div>
+      <div class="stage"><b>📅 Booked</b><span class="small">Calendar invite + reminders sent</span></div>
+      <div class="stage"><b>✅ Showed up</b><span class="small">Call notes attached to the contact</span></div>
+      <div class="stage"><b>🤝 Client</b><span class="small">Onboarding workflow starts</span></div>
+    </div>
+  </section>
+
+  <section class="card" style="margin-top:28px">
+    <h2>What happens after someone inquires</h2>
+    <ul class="timeline">
+      <li><div class="dot">0m</div><div><b>Instant confirmation</b><br><span class="small">“Thanks, Alex — your request is in. Pick a time here…”</span></div></li>
+      <li><div class="dot">1d</div><div><b>Gentle nudge if not booked</b><br><span class="small">One helpful follow-up with the booking link. No spam, easy opt-out.</span></div></li>
+      <li><div class="dot">1h</div><div><b>Reminder before the call</b><br><span class="small">Reduces no-shows and keeps your calendar honest.</span></div></li>
+      <li><div class="dot">✓</div><div><b>After the call</b><br><span class="small">Thank-you message + next-step link, sent while the conversation is fresh.</span></div></li>
+    </ul>
+  </section>
+
+  <footer>
+    Sample demo by <b>CAiC — Cordova AI Creatives</b> · Fictional coach and copy for illustration only; no results are claimed.<br>
+    <a href="https://iooping.github.io/CAiC/">CAiC site</a> · <a href="https://cordova-portfolio.vercel.app/">Joshua Cordova portfolio</a> · <a href="caic-offer-sheet.html">Offer sheet</a>
+  </footer>
+</div>
+<script>
+  document.getElementById('demoForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim() || 'Sample lead';
+    var goal = document.getElementById('goal').value;
+    document.getElementById('leadSlot').innerHTML = '<div class="lead">' + name.replace(/</g,'&lt;') + '<br><span class="small">' + goal.replace(/</g,'&lt;') + '</span></div>';
+    document.getElementById('stage-new').classList.add('active');
+    document.getElementById('success').style.display = 'block';
+    document.getElementById('stage-new').scrollIntoView({behavior:'smooth', block:'center'});
+  });
+</script>
+</body>
+</html>
