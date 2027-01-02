@@ -1,0 +1,132 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CAiC Samples — Cordova AI Creatives</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,600&family=Outfit:wght@400;600;800&display=swap');
+body{background:radial-gradient(1000px 600px at 15% -10%,#274b73 0,transparent 55%),radial-gradient(900px 500px at 95% 10%,#c9a22733 0,transparent 50%),radial-gradient(700px 700px at 50% 115%,#1d3a5f 0,transparent 60%),#0b1626;font-family:'Fraunces',Georgia,serif}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(#f2c14e22 1px,transparent 1px);background-size:26px 26px}
+.hero{position:relative;overflow:hidden;border-radius:32px;padding:64px 30px 52px;box-shadow:0 40px 90px #000a,inset 0 1px 0 #ffffff22}
+.hero::before{content:"✦ ✧ ✦";position:absolute;top:18px;left:0;right:0;color:#f2c14e88;letter-spacing:1.2em;font-size:14px}
+.hero::after{content:"";position:absolute;width:420px;height:420px;border:1px solid #f2c14e33;border-radius:50%;right:-160px;top:-200px;box-shadow:0 0 0 34px #f2c14e11,0 0 0 72px #f2c14e08}
+h1{font-weight:700;letter-spacing:-.01em}h1 em{font-style:italic;background:linear-gradient(100deg,#f7d774,#c9a227 55%,#ffe9b0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub,.tabs,.badge,.price,.grid,table,.flow,.msg,.pipe,.cta,.note{font-family:'Outfit',system-ui,sans-serif}
+.tabs button{transition:.25s;backdrop-filter:blur(6px)}.tabs button:hover{transform:translateY(-2px);border-color:#f2c14e}
+.card{border-radius:28px;padding:36px;background:linear-gradient(180deg,#fffaf0,#fbf4e2);box-shadow:0 34px 80px #0009,inset 0 1px 0 #fff}
+.card h2{font-size:38px;letter-spacing:-.01em}
+.mini{transition:.25s;box-shadow:0 6px 18px #8a6d1f14}.mini:hover{transform:translateY(-4px);box-shadow:0 16px 34px #8a6d1f26;border-color:#c9a227}
+.node{box-shadow:0 14px 30px #12263f33}.msg{box-shadow:0 8px 22px #0001}
+.lead{transition:.2s}.lead:hover{transform:translateY(-2px)}
+.land{box-shadow:inset 0 0 0 1px #c9a22755,0 20px 44px #c9a22722}
+.cta a{box-shadow:0 16px 38px #f2c14e44;transition:.25s}.cta a:hover{transform:translateY(-3px) scale(1.02)}
+.badge{background:#f2c14e14;backdrop-filter:blur(4px)}
+
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#0e1a2b;color:#f5ecd7}
+a{color:#f2c14e}.wrap{max-width:1120px;margin:auto;padding:28px 18px 60px}
+.hero{border:1px solid #c9a22755;border-radius:24px;padding:42px 30px;background:radial-gradient(800px 400px at 85% -10%,#f2c14e33,transparent),linear-gradient(135deg,#12263f,#0e1a2b 60%,#1d3a5f);text-align:center}
+.eyebrow{letter-spacing:.35em;font-size:12px;color:#f2c14e;text-transform:uppercase}
+h1{font-size:clamp(38px,7vw,72px);margin:12px 0 6px;line-height:1.02}h1 em{color:#f2c14e}
+.sub{font-family:system-ui,sans-serif;color:#d8e2f0;max-width:680px;margin:14px auto;line-height:1.6}
+.badge{display:inline-block;border:1px dashed #f2c14e88;border-radius:999px;padding:6px 14px;font-family:system-ui,sans-serif;font-size:13px;color:#ffe9b0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:26px 0 18px;font-family:system-ui,sans-serif}
+.tabs button{background:#16293f;color:#d8e2f0;border:1px solid #c9a22744;border-radius:999px;padding:10px 18px;cursor:pointer;font-size:15px}
+.tabs button.on{background:#f2c14e;color:#12263f;font-weight:700;border-color:#f2c14e}
+.panel{display:none}.panel.on{display:block;animation:fade .35s}@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.card{background:#fbf4e2;color:#1c2b3a;border-radius:20px;padding:28px;box-shadow:0 24px 60px #0008}
+.card h2{margin:0 0 4px;font-size:32px}.price{font-family:system-ui,sans-serif;color:#8a6d1f;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px;font-family:system-ui,sans-serif}
+.mini{background:#fff;border:1px solid #e7d9b8;border-radius:14px;padding:16px}.mini b{display:block;margin-bottom:6px}
+.pass{color:#1e7d46;font-weight:700}.fail{color:#b3261e;font-weight:700}.warn{color:#b26a00;font-weight:700}
+table{width:100%;border-collapse:collapse;font-family:system-ui,sans-serif;margin-top:14px}td,th{padding:10px;border-bottom:1px solid #e7d9b8;text-align:left}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-family:system-ui,sans-serif;margin-top:18px}
+.node{background:#12263f;color:#f5ecd7;border-radius:14px;padding:14px 16px;flex:1;min-width:150px;text-align:center}.node small{display:block;color:#f2c14e;margin-top:4px}
+.arrow{font-size:22px;color:#c9a227}
+.msg{background:#e9f5ec;border-radius:16px 16px 16px 4px;padding:14px 16px;font-family:system-ui,sans-serif;margin:10px 0;max-width:640px}
+.msg.me{background:#12263f;color:#f5ecd7;border-radius:16px 16px 4px 16px;margin-left:auto}
+.pipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;font-family:system-ui,sans-serif;margin-top:16px}
+.col{background:#eef2f7;border-radius:14px;padding:12px}.col h4{margin:2px 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#52657a}
+.lead{background:#fff;border-radius:10px;padding:10px;margin-bottom:8px;box-shadow:0 2px 8px #0001}.lead small{color:#7a8a9c}
+.cta{text-align:center;margin-top:34px;font-family:system-ui,sans-serif}.cta a{display:inline-block;background:#f2c14e;color:#12263f;font-weight:800;text-decoration:none;padding:14px 28px;border-radius:999px}
+.note{font-family:system-ui,sans-serif;color:#9fb2c8;font-size:13px;text-align:center;margin-top:14px;line-height:1.6}
+.land{background:linear-gradient(135deg,#fff7e6,#ffe9c4);border-radius:16px;padding:30px;text-align:center;margin-top:16px}
+.land h3{font-size:34px;margin:6px 0}.land p{font-family:system-ui,sans-serif;color:#52657a}
+</style></head><body><div class="wrap">
+<header class="hero"><div class="eyebrow">Cordova AI Creatives</div>
+<h1>See the work<br>before you <em>book it.</em></h1>
+<p class="sub">Sample outputs from CAiC micro-services for coaches, consultants, course creators, and agencies — audits, workflows, booking systems, and landing pages in GoHighLevel &amp; Kajabi.</p>
+<span class="badge">✦ Samples below are fictional demos, clearly labelled — not client results</span></header>
+
+<nav class="tabs" id="tabs">
+<button class="on" data-p="audit">🔍 Audit</button><button data-p="workflow">⚙️ Workflow</button>
+<button data-p="booking">📅 Booking + Follow-Up</button><button data-p="landing">🎨 Landing Page</button>
+<button data-p="pipeline">🗂️ Pipeline</button></nav>
+
+<section class="panel on" id="audit"><div class="card">
+<h2>Funnel &amp; Automation Audit</h2><div class="price">₱2,999 / US$59 · 3 days · Pass/Fail checklist + top 5 fixes + Loom walkthrough</div>
+<table><tr><th>Check</th><th>Sample finding</th><th>Status</th></tr>
+<tr><td>Lead capture form</td><td>Form works, but no instant confirmation message</td><td class="warn">⚠ Fix</td></tr>
+<tr><td>Booking calendar</td><td>Timezone shows host time only — guests book wrong hour</td><td class="fail">✗ Fail</td></tr>
+<tr><td>Reminder workflow</td><td>24h + 1h reminders firing correctly</td><td class="pass">✓ Pass</td></tr>
+<tr><td>No-show follow-up</td><td>Missing — no-shows never hear from you again</td><td class="fail">✗ Fail</td></tr>
+<tr><td>Pipeline stages</td><td>Stages exist, but won/lost never updated</td><td class="warn">⚠ Fix</td></tr></table>
+<div class="grid"><div class="mini"><b>Top fix #1</b>Add instant confirmation + calendar invite on booking.</div>
+<div class="mini"><b>Top fix #2</b>Guest-timezone display on the booking page.</div>
+<div class="mini"><b>Top fix #3</b>No-show rescue message 15 minutes after missed call.</div></div>
+</div></section>
+
+<section class="panel" id="workflow"><div class="card">
+<h2>One Workflow, Built &amp; Tested</h2><div class="price">₱4,999 / US$97 · 3–5 days · tested with test contacts + screenshots</div>
+<p style="font-family:system-ui,sans-serif">Sample: appointment-relative reminder + no-show rescue, branching on pipeline stage.</p>
+<div class="flow"><div class="node">📅 Call booked<small>trigger</small></div><div class="arrow">→</div>
+<div class="node">✉️ Instant confirm<small>+ calendar invite</small></div><div class="arrow">→</div>
+<div class="node">⏰ 24h / 1h reminders<small>email + SMS</small></div><div class="arrow">→</div>
+<div class="node">🔀 Stage check<small>showed or no-show?</small></div><div class="arrow">→</div>
+<div class="node">💬 Rescue / thank-you<small>right message, right time</small></div></div>
+<div class="grid"><div class="mini"><b>Tested</b>12 scenarios: reschedule, cancel, late flag, duplicate booking.</div>
+<div class="mini"><b>Handover</b>Screenshots + short note you can follow without me.</div>
+<div class="mini"><b>Safe</b>Test contacts only — your real leads untouched.</div></div>
+</div></section>
+
+<section class="panel" id="booking"><div class="card">
+<h2>Booking + Follow-Up Setup</h2><div class="price">₱7,999 / US$149 · 5–7 days · calendar, messages, pipeline, end-to-end test</div>
+<div class="msg">Hi Ana! Your discovery call is confirmed for Thu 3:00 PM (your time). Add it to your calendar here 👇</div>
+<div class="msg me">Reminder: we talk tomorrow at 3:00 PM. Reply YES to confirm, or tap to reschedule.</div>
+<div class="msg">Starting in 1 hour — here's your meeting link. See you soon!</div>
+<div class="msg me">Missed you today — no worries. Pick a new time that works for you here.</div>
+<div class="grid"><div class="mini"><b>Confirmation</b>Instant, with calendar invite + timezone clarity.</div>
+<div class="mini"><b>Reminders</b>24h and 1h, polite and short.</div>
+<div class="mini"><b>No-show rescue</b>One-tap rebooking instead of a lost lead.</div></div>
+</div></section>
+
+<section class="panel" id="landing"><div class="card">
+<h2>Landing Page Refresh</h2><div class="price">₱9,999 / US$197 · 1 page, your copy, warm filled design</div>
+<div class="land"><div class="eyebrow" style="color:#8a6d1f">Sample coach page</div>
+<h3>Clarity for your next<br>business decision.</h3>
+<p>A free 30-minute discovery call for founders who feel stuck between options.</p>
+<p><a href="#" onclick="return false" style="background:#12263f;color:#f5ecd7;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:700">Book my free call →</a></p>
+<p style="font-size:13px">No pressure · No pitch deck · Just a clear next step</p></div>
+<div class="grid"><div class="mini"><b>Custom values</b>Text, colors, images driven from one place — rebrand in minutes.</div>
+<div class="mini"><b>Mobile-first</b>Designed for the phone your leads actually use.</div>
+<div class="mini"><b>Honest copy</b>No fake testimonials, no revenue promises.</div></div>
+</div></section>
+
+<section class="panel" id="pipeline"><div class="card">
+<h2>CRM Pipeline That Moves Itself</h2><div class="price">Part of Lead-to-Booking System · ₱25,000 founding / US$497–750 · 10–14 days</div>
+<div class="pipe">
+<div class="col"><h4>New Lead</h4><div class="lead">Ana R.<small>form · 2m ago</small></div><div class="lead">Marco T.<small>DM · 1h ago</small></div></div>
+<div class="col"><h4>Booked</h4><div class="lead">Sofia L.<small>Thu 3:00 PM ✓</small></div></div>
+<div class="col"><h4>Showed</h4><div class="lead">David K.<small>proposal sent</small></div></div>
+<div class="col"><h4>No-Show</h4><div class="lead">Ruth M.<small>rescue sent ↩</small></div></div>
+<div class="col"><h4>Won</h4><div class="lead">Team Alvarez<small>onboarding 🎉</small></div></div></div>
+<div class="grid"><div class="mini"><b>Automatic stage moves</b>Booking, showing, and no-show update the board for you.</div>
+<div class="mini"><b>One client at a time</b>Async-first, end-of-day updates, Loom handover.</div>
+<div class="mini"><b>You own the accounts</b>Your GHL/Kajabi, your data, your subscriptions.</div></div>
+</div></section>
+
+<div class="cta"><a href="mailto:joshuacondezcordova29@gmail.com?subject=CAiC%20sample%20inquiry">Start with an audit — ₱2,999 →</a></div>
+<p class="note">CAiC · Cordova AI Creatives · Joshua Cordova · DMVA background in GoHighLevel/Kajabi funnels &amp; automation<br>
+Samples are fictional demonstrations of deliverable format and quality. No client results are claimed. Audit fee credited toward a build booked within 14 days.</p>
+</div>
+<script>
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));
+document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===b.dataset.p));});
+</script></body></html>
